@@ -1,0 +1,256 @@
+html {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    background: #FFFAC7;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 15px;
+    padding-bottom: 10px;
+    font-family: 'Anton';
+    font-size: xx-large;
+    color: white;
+    background: #11406e;
+}
+
+.menu-left,
+.menu-right {
+    display: flex;
+    width: 25%;
+    justify-content: space-between;
+    font-size: xx-large;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: xx-large;
+    transition: color 0.3s, transform 0.3s;
+}
+
+a.activo {
+    color: #F9C728;
+    font-weight: bold;
+}
+
+header a:hover,
+footer a:hover,
+#logo:hover,
+#redes:hover,
+#horario:hover,
+#formulario button:hover {
+    transform: scale(1.1);
+}
+
+#logo {
+    height: 100px;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'BEBAS NEUE';
+    font-size: 100px;
+}
+
+h3 {
+    color: #11406e;
+    margin: 0;
+}
+
+.top {
+    display: flex;
+    height: 500px;
+    gap: 100px;
+}
+
+#redes {
+    background: white;
+    width: 40%;
+    border-radius: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5%;
+    padding: 3%;
+    transition: color 0.3s, transform 0.3s;
+}
+
+div h3 {
+    color: #E8272C;
+    font-family: 'BEBAS NEUE';
+    font-size: 80px;
+}
+
+#redes div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#redes #text {
+    display: flex;
+    flex-direction: column;
+    color: #11406e;
+}
+
+#redes p {
+    font-family: 'Montserrat';
+    font-size: 50px;
+    margin: 0;
+}
+
+#redes img {
+    width: 80px;
+    height: 80px;
+}
+
+#horario {
+    background: white;
+    width: 40%;
+    border-radius: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5%;
+    padding: 3%;
+    transition: color 0.3s, transform 0.3s;
+}
+
+#horario p {
+    font-family: 'Montserrat';
+    font-size: 50px;
+    color: #11406e;
+    margin: 0;
+}
+
+#formulario {
+    width: 80%;
+    background-color: white;
+    border-radius: 100px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 5%;
+}
+
+#formulario h3 {
+    align-self: center;
+}
+
+form {
+    padding: 0px 100px 100px 100px;
+}
+
+form label {
+    font-family: 'Montserrat';
+    font-size: 40px;
+    color: #11406e;
+    margin: 0;
+}
+
+form input,
+form textarea {
+    margin: 0;
+    border-color: #E8272C;
+    border-radius: 100px;
+    font-size: 20px;
+}
+
+form input {
+    height: 50px;
+}
+
+.fila {
+    display: flex;
+    gap: 20px;
+    /* separación entre nombre y apellidos */
+    margin-bottom: 15px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    /* etiqueta encima del input */
+    flex: 1;
+    /* hace que nombre y apellidos ocupen el mismo ancho */
+    height: 100px;
+}
+
+#nombre {
+    width: 40%;
+}
+
+#apellidos {
+    width: 50%;
+}
+
+#texto {
+    height: 300px;
+    border-radius: 0px;
+}
+
+#texto textarea {
+    height: 90%;
+    border-radius: 10px;
+}
+
+.opcional {
+    align-self: self-start;
+    font-size: 30px;
+    color: #11406e;
+    font-family: 'Montserrat';
+    margin: 0;
+    margin-left: 100px;
+}
+
+#formulario button {
+    display: flex;
+    justify-content: center;
+    width: 40%;
+    background: #E8272C;
+    border-radius: 100px;
+    border: 5px solid #11406e;
+    transition: color 0.3s, transform 0.3s;
+    margin-bottom: 50px;
+
+    color: #F9C728;
+    font-size: 50px;
+    align-self: center;
+}
+
+
+footer {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 15px;
+    padding-bottom: 10px;
+    font-family: 'Anton';
+    font-size: xx-large;
+    color: white;
+    background: #11406e;
+    margin-top: 15%;
+}
+
+footer div {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}

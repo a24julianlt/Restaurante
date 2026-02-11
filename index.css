@@ -1,0 +1,128 @@
+html {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    background: #FFFAC7;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 15px;
+    padding-bottom: 10px;
+    font-family: 'Anton';
+    font-size: xx-large;
+    color: white;
+    background: #11406e;
+}
+
+.menu-left,
+.menu-right {
+    display: flex;
+    width: 25%;
+    justify-content: space-between;
+    font-size: xx-large;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: xx-large;
+    transition: color 0.3s, transform 0.3s;
+}
+
+a.activo {
+    color: #F9C728;
+    font-weight: bold;
+}
+
+header a:hover,
+footer a:hover,
+#logo:hover,
+#pedir:hover,
+#promociones:hover {
+    transform: scale(1.1);
+}
+
+#logo {
+    height: 100px;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'BEBAS NEUE';
+    font-size: 100px;
+}
+
+h2 {
+    color: #E8272C;
+    margin: 0;
+}
+
+h3 {
+    color: #11406e;
+    margin: 0;
+}
+
+main img {
+    width: 50%;
+}
+
+main div {
+    display: flex;
+    width: 75%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#pedir,
+#promociones {
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    background: #E8272C;
+    border-radius: 100px;
+    border: 5px solid #11406e;
+    transition: color 0.3s, transform 0.3s;
+    margin: 100px;
+}
+
+#pedir a,
+#promociones a {
+    color: #F9C728;
+    font-size: 100px;
+}
+
+footer {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 15px;
+    padding-bottom: 10px;
+    font-family: 'Anton';
+    font-size: xx-large;
+    color: white;
+    background: #11406e;
+    margin-top: 15%;
+}
+
+footer div {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+
